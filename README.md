@@ -1,6 +1,6 @@
 # Erwin Pawliczek
 
-ChemE at the University of Houston. Sometimes, I hear the memory allocation
+Chillin
 
 ## Linux Kernel
 
